@@ -10,10 +10,19 @@
 
 ## Download Dataset
 
+The dataset is public. You do not need an account or an access key. The script uses only the Python standard library:
+
 ```bash
-pip install minio
 python scripts/download_data.py
+unzip WIT-UAV-Dataset_split.zip
 ```
+
+The training scripts read `WIT-UAV-Dataset_split/` from the root of this repository, so run the commands there.
+
+You can also download the files directly:
+
+- [WIT-UAV-Dataset.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset.zip) (1.8 GB): images and labels, grouped by recording
+- [WIT-UAV-Dataset_split.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset_split.zip) (1.8 GB): images and labels, split into train, val, and test
 
 ## Test Object Detection
 
@@ -98,6 +107,12 @@ You may need to adjust the batch size according to your GPU memory by using the 
    ```Shell
    ./scripts/setup.sh
    ```
+
+## License
+
+The WIT-UAS dataset (the images and labels) is licensed under the [Creative Commons Attribution 4.0 International License (CC BY 4.0)](./LICENSE-DATASET). You can share and adapt the data for any purpose, including commercial use, if you give appropriate credit. To give credit, cite the paper below.
+
+This license applies only to the dataset. It does not apply to the code in this repository.
 
 ## Citation
 If you find this repository useful for your work, please cite the following paper:
