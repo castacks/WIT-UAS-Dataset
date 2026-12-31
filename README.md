@@ -10,7 +10,7 @@
 
 ## Download Dataset
 
-The dataset is public. You do not need an account or an access key. The script uses only the Python standard library:
+The dataset is public on [Hugging Face](https://huggingface.co/datasets/theairlabcmu/WIT-UAS). You do not need an account or an access key. The script uses only the Python standard library:
 
 ```bash
 python scripts/download_data.py
@@ -21,8 +21,10 @@ The training scripts read `WIT-UAV-Dataset_split/` from the root of this reposit
 
 You can also download the files directly:
 
-- [WIT-UAV-Dataset.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset.zip) (1.8 GB): images and labels, grouped by recording
-- [WIT-UAV-Dataset_split.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset_split.zip) (1.8 GB): images and labels, split into train, val, and test
+- [WIT-UAV-Dataset.zip](https://huggingface.co/datasets/theairlabcmu/WIT-UAS/resolve/main/WIT-UAV-Dataset.zip) (1.8 GB): images and labels, grouped by recording
+- [WIT-UAV-Dataset_split.zip](https://huggingface.co/datasets/theairlabcmu/WIT-UAS/resolve/main/WIT-UAV-Dataset_split.zip) (1.8 GB): images and labels, split into train, val, and test
+
+The AirLab server at CMU has a second copy of [WIT-UAV-Dataset.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset.zip) and [WIT-UAV-Dataset_split.zip](https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset/WIT-UAV-Dataset_split.zip), but it may not be reachable from outside the CMU network.
 
 ## Test Object Detection
 

@@ -1,4 +1,4 @@
-"""Download the WIT-UAS dataset from the public AirLab Cloud bucket.
+"""Download the WIT-UAS dataset from Hugging Face.
 
 Needs only the Python standard library. No account or access key is required.
 """
@@ -7,10 +7,7 @@ import shutil
 import urllib.request
 from pathlib import Path
 
-BASE_URL = (
-    "https://airlab-cloud.andrew.cmu.edu:8080/swift/v1/"
-    "AUTH_ac8533a83cff4d48bc8c608ad222d330/wit-uas-dataset"
-)
+BASE_URL = "https://huggingface.co/datasets/theairlabcmu/WIT-UAS/resolve/main"
 FILES = ["WIT-UAV-Dataset.zip", "WIT-UAV-Dataset_split.zip"]
 
 
