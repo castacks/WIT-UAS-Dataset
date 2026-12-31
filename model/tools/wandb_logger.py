@@ -12,20 +12,21 @@ import torch
 
 import wandb
 
-PROJECT_NAME = "2023-IROS-WIT-UAV"
-WANDB_ENTITY = "cmu-ri-wildfire"
+DEFAULT_PROJECT = "2023-IROS-WIT-UAV"
 BATCH_INTERVAL = 2
 
 
 def init(config=None, name=""):
     """init wandb logger, sets train and eval blobs hooked to epoch as x-axis
 
+    Runs go to the default entity of the logged in wandb account. The standard wandb
+    environment variables change this: WANDB_ENTITY, WANDB_PROJECT and WANDB_MODE.
+
     Args:
         config (dict, optional): settings to upload. Defaults to None.
     """
     wandb.init(
-        project=PROJECT_NAME,
-        entity=WANDB_ENTITY,
+        project=os.environ.get("WANDB_PROJECT", DEFAULT_PROJECT),
         config=config,
         name=str(datetime.now()) + " " + name,
     )

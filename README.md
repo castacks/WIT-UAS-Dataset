@@ -82,7 +82,17 @@ There are 2 options:
      wandb login
      ```
 
-Send an email to [Mukai (Tom Notch) Yu](mailto:mukaiy@andrew.cmu.edu) if you are not invited to team *cmu-ri-wildfire*.
+Runs are saved to the default account or team of your wandb login, in the project `2023-IROS-WIT-UAV`. To change this, set these environment variables before you start the training:
+
+- `WANDB_ENTITY`: the wandb account or team that receives the runs
+- `WANDB_PROJECT`: the project name
+- `WANDB_MODE`: `offline` saves the runs only on your computer, and `disabled` turns wandb off. Neither mode needs an account.
+
+For example, to train without wandb:
+
+```Shell
+WANDB_MODE=disabled ./model/yolo/train.py
+```
 
 ### Run training on WIT dataset
 
